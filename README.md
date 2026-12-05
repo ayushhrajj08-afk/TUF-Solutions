@@ -162,4 +162,12 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0009-palindrome-number) |
+## Hash Table
+|  |
+| ------- |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+## String
+|  |
+| ------- |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 <!---LeetCode Topics End-->
