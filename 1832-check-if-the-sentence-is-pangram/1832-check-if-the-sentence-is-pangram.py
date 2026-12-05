@@ -1,8 +1,8 @@
 class Solution(object):
     def checkIfPangram(self, sentence):
-        alphab = "abcdefghijklmnopqrstuvwxyz"
+        alphab="abcdefghijklmnopqrstuvwxyz"
         for i in alphab:
-            if sentence.count(i) < 1:
+            if(sentence.count(i)<1):
                 return False
         return True
         
