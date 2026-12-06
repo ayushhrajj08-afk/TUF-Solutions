@@ -162,6 +162,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -170,4 +171,12 @@
 |  |
 | ------- |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+## Array
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
