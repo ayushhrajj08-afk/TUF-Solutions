@@ -171,10 +171,12 @@
 |  |
 | ------- |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2942-find-words-containing-character](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2942-find-words-containing-character) |
 ## Array
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
+| [2942-find-words-containing-character](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2942-find-words-containing-character) |
 ## Matrix
 |  |
 | ------- |
