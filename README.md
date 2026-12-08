@@ -163,6 +163,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
+| [0507-perfect-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Hash Table
 |  |
