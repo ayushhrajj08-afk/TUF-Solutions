@@ -165,6 +165,7 @@
 | [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
 | [0507-perfect-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1486-xor-operation-in-an-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Hash Table
 |  |
@@ -185,4 +186,8 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1486-xor-operation-in-an-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
