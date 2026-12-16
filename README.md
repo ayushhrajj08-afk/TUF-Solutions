@@ -249,4 +249,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
