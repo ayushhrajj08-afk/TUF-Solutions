@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **43** | 1 | 42 | 0 | `2026-11-27` |
+| **51** | 1 | 50 | 0 | `2026-12-16` |
 
 ---
 
@@ -58,7 +58,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [0009 Palindrome Number](./0009-palindrome-number) | [0009-palindrome-number](./0009-palindrome-number/0009-palindrome-number.java) [JAVA](./0009-palindrome-number/solution.java) | 🟡 Medium | `General` | `2026-11-06` |
+| 0001 | [0009 Palindrome Number](./0009-palindrome-number) | [0009-palindrome-number](./0009-palindrome-number/0009-palindrome-number.java) [JAVA](./0009-palindrome-number/solution.java) | 🟡 Medium | `General` | `2026-11-29` |
 
 ### 0029-divide-two-integers (1)
 
@@ -66,11 +66,23 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0029 Divide Two Integers](./0029-divide-two-integers) | [0029-divide-two-integers](./0029-divide-two-integers/0029-divide-two-integers.java) | 🟡 Medium | `General` | `2026-11-15` |
 
+### 0048-rotate-image (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0048 Rotate Image](./0048-rotate-image) | [0048-rotate-image](./0048-rotate-image/0048-rotate-image.java) | 🟡 Medium | `General` | `2026-12-06` |
+
 ### 0050-powx-n (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0050 Powx N](./0050-powx-n) | [0050-powx-n](./0050-powx-n/0050-powx-n.java) | 🟡 Medium | `General` | `2026-11-20` |
+
+### 0058-length-of-last-word (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0058 Length Of Last Word](./0058-length-of-last-word) | [0058-length-of-last-word](./0058-length-of-last-word/0058-length-of-last-word.java) | 🟡 Medium | `General` | `2026-11-26` |
 
 ### 0069-sqrtx (1)
 
@@ -90,11 +102,17 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0151 Reverse Words In A String](./0151-reverse-words-in-a-string) | [0151-reverse-words-in-a-string](./0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java) | 🟡 Medium | `Strings` | `2026-11-15` |
 
+### 0507-perfect-number (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0507 Perfect Number](./0507-perfect-number) | [0507-perfect-number](./0507-perfect-number/0507-perfect-number.java) | 🟡 Medium | `General` | `2026-12-08` |
+
 ### 0709-to-lower-case (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [0709 To Lower Case](./0709-to-lower-case) | [0709-to-lower-case](./0709-to-lower-case/0709-to-lower-case.java) | 🟡 Medium | `General` | `2026-11-13` |
+| 0001 | [0709 To Lower Case](./0709-to-lower-case) | [0709-to-lower-case](./0709-to-lower-case/0709-to-lower-case.java) | 🟡 Medium | `General` | `2026-12-08` |
 
 ### 0977-squares-of-a-sorted-array (1)
 
@@ -102,11 +120,29 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0977 Squares Of A Sorted Array](./0977-squares-of-a-sorted-array) | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java) | 🟡 Medium | `Arrays` | `2026-11-20` |
 
+### 1281-subtract-the-product-and-sum-of-digits-of-an-integer (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1281 Subtract The Product And Sum Of Digits Of An Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer) | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.java) | 🟡 Medium | `General` | `2026-12-07` |
+
+### 1486-xor-operation-in-an-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1486 Xor Operation In An Array](./1486-xor-operation-in-an-array) | [1486-xor-operation-in-an-array](./1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.java) | 🟡 Medium | `Bit-Manipulation` | `2026-12-09` |
+
 ### 1550-three-consecutive-odds (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1550 Three Consecutive Odds](./1550-three-consecutive-odds) | [1550-three-consecutive-odds](./1550-three-consecutive-odds/1550-three-consecutive-odds.java) | 🟡 Medium | `General` | `2026-11-12` |
+
+### 1832-check-if-the-sentence-is-pangram (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1832 Check If The Sentence Is Pangram](./1832-check-if-the-sentence-is-pangram) | [1832-check-if-the-sentence-is-pangram](./1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java) [1832-check-if-the-sentence-is-pangram](./1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.py) | 🟡 Medium | `General` | `2026-12-05` |
 
 ### 1859-sorting-the-sentence (1)
 
@@ -144,6 +180,18 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [2798 Number Of Employees Who Met The Target](./2798-number-of-employees-who-met-the-target) | [JAVA](./2798-number-of-employees-who-met-the-target/Solution.java) | 🟡 Medium | `General` | `2026-11-15` |
 
+### 2894-divisible-and-non-divisible-sums-difference (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2894 Divisible And Non Divisible Sums Difference](./2894-divisible-and-non-divisible-sums-difference) | [2894-divisible-and-non-divisible-sums-difference](./2894-divisible-and-non-divisible-sums-difference/2894-divisible-and-non-divisible-sums-difference.java) | 🟡 Medium | `General` | `2026-12-09` |
+
+### 2942-find-words-containing-character (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [2942 Find Words Containing Character](./2942-find-words-containing-character) | [2942-find-words-containing-character](./2942-find-words-containing-character/2942-find-words-containing-character.java) | 🟡 Medium | `General` | `2026-12-07` |
+
 ### 3024-type-of-triangle (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -155,39 +203,3 @@
 <p align="center">
   Crafted with ❤️ for Problem Solvers by <a href="https://github.com/Arora-Sir">Mohit Arora</a> &nbsp;|&nbsp; Practice on <a href="https://takeuforward.org/pricing?affiliate=arorasir">TakeUForward (TUF+)</a> &nbsp;|&nbsp; ⭐ <a href="https://github.com/Arora-Sir/TUFHub">Star TUFHub on GitHub</a>
 </p>
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0009-palindrome-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0009-palindrome-number) |
-| [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
-| [0507-perfect-number](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0507-perfect-number) |
-| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
-| [1486-xor-operation-in-an-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1486-xor-operation-in-an-array) |
-| [2894-divisible-and-non-divisible-sums-difference](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
-## Hash Table
-|  |
-| ------- |
-| [1832-check-if-the-sentence-is-pangram](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
-## String
-|  |
-| ------- |
-| [0709-to-lower-case](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0709-to-lower-case) |
-| [1832-check-if-the-sentence-is-pangram](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
-| [2942-find-words-containing-character](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2942-find-words-containing-character) |
-## Array
-|  |
-| ------- |
-| [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
-| [2942-find-words-containing-character](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2942-find-words-containing-character) |
-## Matrix
-|  |
-| ------- |
-| [0048-rotate-image](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0048-rotate-image) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1486-xor-operation-in-an-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1486-xor-operation-in-an-array) |
-<!---LeetCode Topics End-->
