@@ -218,8 +218,17 @@
 |  |
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
 ## Matrix
 |  |
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1572-matrix-diagonal-sum) |
+## Hash Table
+|  |
+| ------- |
+| [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
+## Counting
+|  |
+| ------- |
+| [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
 <!---LeetCode Topics End-->
