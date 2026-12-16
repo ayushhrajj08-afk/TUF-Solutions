@@ -214,4 +214,12 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1572-matrix-diagonal-sum) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
