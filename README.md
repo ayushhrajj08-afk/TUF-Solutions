@@ -254,4 +254,8 @@
 |  |
 | ------- |
 | [2235-add-two-integers](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2235-add-two-integers) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
