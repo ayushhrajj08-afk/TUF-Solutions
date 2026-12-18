@@ -9,18 +9,16 @@ class Solution {
             Map.entry('D',500),
             Map.entry('M',1000)
         ));
-        char arr[]=s.toCharArray();
         int ans=0;
-        for(int i=0;i<arr.length-1;i++){
-            if(rome.get(arr[i+1])>rome.get(arr[i])){
-                ans-=rome.get(arr[i]);
+        for(int i=0;i<s.length()-1;i++){
+            if(rome.get(s.charAt(i+1))>rome.get(s.charAt(i))){
+                ans-=rome.get(s.charAt(i));
             }
             else{
-            ans+=rome.get(arr[i]);
+            ans+=rome.get(s.charAt(i));
             }
         }
-        ans+=rome.get(arr[arr.length-1]);
+        ans+=rome.get(s.charAt(s.length()-1));
         return ans;
-
     }
 }
