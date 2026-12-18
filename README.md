@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **51** | 1 | 50 | 0 | `2026-12-16` |
+| **52** | 1 | 51 | 0 | `2026-12-18` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (25)
+### DSA (26)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -35,12 +35,13 @@
 | 0017 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | ⚪ Unspecified | `General` | `2026-10-26` |
 | 0018 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | ⚪ Unspecified | `General` | `2026-10-26` |
 | 0019 | [101. Reverse a number](./DSA/General/reverse-a-number) | [JAVA](./DSA/General/reverse-a-number/solution.java) | 🟡 Medium | `General` | `2026-11-01` |
-| 0020 | [70. Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [JAVA](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-03` |
-| 0021 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [JAVA](./DSA/Arrays/search-x-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-27` |
-| 0022 | [1031. Selection Sort](./DSA/Arrays/selection-sort) | [JAVA](./DSA/Arrays/selection-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-11-17` |
-| 0023 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-10` |
-| 0024 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [JAVA](./DSA/Arrays/sum-of-array-elements/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-21` |
-| 0025 | [1. Two Sum](./DSA/Arrays/two-sum) | [JAVA](./DSA/Arrays/two-sum/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-27` |
+| 0020 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [JAVA](./DSA/Arrays/reverse-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-18` |
+| 0021 | [70. Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [JAVA](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-03` |
+| 0022 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [JAVA](./DSA/Arrays/search-x-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-27` |
+| 0023 | [1031. Selection Sort](./DSA/Arrays/selection-sort) | [JAVA](./DSA/Arrays/selection-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-11-17` |
+| 0024 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-10` |
+| 0025 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [JAVA](./DSA/Arrays/sum-of-array-elements/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-21` |
+| 0026 | [1. Two Sum](./DSA/Arrays/two-sum) | [JAVA](./DSA/Arrays/two-sum/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-27` |
 
 ### 0001-two-sum (1)
 
@@ -203,62 +204,3 @@
 <p align="center">
   Crafted with ❤️ for Problem Solvers by <a href="https://github.com/Arora-Sir">Mohit Arora</a> &nbsp;|&nbsp; Practice on <a href="https://takeuforward.org/pricing?affiliate=arorasir">TakeUForward (TUF+)</a> &nbsp;|&nbsp; ⭐ <a href="https://github.com/Arora-Sir/TUFHub">Star TUFHub on GitHub</a>
 </p>
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Two Pointers
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-| [0344-reverse-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0344-reverse-string) |
-## String
-|  |
-| ------- |
-| [0013-roman-to-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0013-roman-to-integer) |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-| [0344-reverse-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0344-reverse-string) |
-## Array
-|  |
-| ------- |
-| [1572-matrix-diagonal-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1572-matrix-diagonal-sum) |
-| [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
-| [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
-## Matrix
-|  |
-| ------- |
-| [1572-matrix-diagonal-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1572-matrix-diagonal-sum) |
-## Hash Table
-|  |
-| ------- |
-| [0013-roman-to-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0013-roman-to-integer) |
-| [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
-## Counting
-|  |
-| ------- |
-| [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
-## String Matching
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## Z Algorithm
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## Knuth–Morris–Pratt Algorithm
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## Boyer–Moore String-Search Algorithm
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## Math
-|  |
-| ------- |
-| [0013-roman-to-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0013-roman-to-integer) |
-| [2235-add-two-integers](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2235-add-two-integers) |
-## Database
-|  |
-| ------- |
-| [1757-recyclable-and-low-fat-products](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
-<!---LeetCode Topics End-->
