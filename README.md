@@ -214,6 +214,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0344-reverse-string](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0344-reverse-string) |
 ## Array
@@ -229,6 +230,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0013-roman-to-integer) |
 | [1748-sum-of-unique-elements](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1748-sum-of-unique-elements) |
 ## Counting
 |  |
@@ -253,6 +255,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0013-roman-to-integer) |
 | [2235-add-two-integers](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2235-add-two-integers) |
 ## Database
 |  |
