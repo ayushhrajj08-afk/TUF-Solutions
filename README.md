@@ -215,4 +215,8 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0058-length-of-last-word) |
+## Database
+|  |
+| ------- |
+| [1683-invalid-tweets](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
