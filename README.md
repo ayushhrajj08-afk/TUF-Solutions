@@ -211,4 +211,8 @@
 |  |
 | ------- |
 | [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
