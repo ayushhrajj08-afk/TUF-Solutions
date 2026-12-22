@@ -211,6 +211,7 @@
 |  |
 | ------- |
 | [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 ## String
 |  |
 | ------- |
@@ -219,4 +220,8 @@
 |  |
 | ------- |
 | [1683-invalid-tweets](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1683-invalid-tweets) |
+## Math
+|  |
+| ------- |
+| [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 <!---LeetCode Topics End-->
