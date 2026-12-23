@@ -217,6 +217,7 @@
 | ------- |
 | [0058-length-of-last-word](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
+| [3794-reverse-string-prefix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3794-reverse-string-prefix) |
 ## Database
 |  |
 | ------- |
@@ -229,4 +230,5 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
+| [3794-reverse-string-prefix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
