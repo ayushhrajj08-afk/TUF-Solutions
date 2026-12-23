@@ -216,6 +216,7 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
 ## Database
 |  |
 | ------- |
@@ -224,4 +225,8 @@
 |  |
 | ------- |
 | [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
