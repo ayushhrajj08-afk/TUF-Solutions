@@ -210,6 +210,7 @@
 ## Array
 |  |
 | ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 ## String
@@ -225,6 +226,7 @@
 ## Math
 |  |
 | ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Two Pointers
 |  |
