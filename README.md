@@ -210,6 +210,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0001-two-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -238,4 +239,8 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1480-running-sum-of-1d-array) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
