@@ -211,6 +211,7 @@
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1480-running-sum-of-1d-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 ## String
@@ -233,4 +234,8 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
 | [3794-reverse-string-prefix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3794-reverse-string-prefix) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
