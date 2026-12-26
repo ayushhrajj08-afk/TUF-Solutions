@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **52** | 1 | 51 | 0 | `2026-12-18` |
+| **52** | 1 | 51 | 0 | `2026-12-26` |
 
 ---
 
@@ -23,7 +23,7 @@
 | 0005 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [JAVA](./DSA/General/factorial-of-a-given-number-i/solution.java) | ⚪ Unspecified | `General` | `2026-11-01` |
 | 0006 | [921. Factorial of a Given Number](./DSA/General/factorial-of-a-given-number-ii) | [JAVA](./DSA/General/factorial-of-a-given-number-ii/solution.java) | ⚪ Unspecified | `General` | `2026-11-03` |
 | 0007 | [786. Find square root of a number](./DSA/General/find-square-root-of-a-number) | [JAVA](./DSA/General/find-square-root-of-a-number/solution.java) | ⚪ Unspecified | `General` | `2026-11-13` |
-| 0008 | [1013. Insertion Sorting](./DSA/Arrays/insertion-sorting) | [JAVA](./DSA/Arrays/insertion-sorting/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-17` |
+| 0008 | [1013. Insertion Sorting](./DSA/Arrays/insertion-sorting) | [JAVA](./DSA/Arrays/insertion-sorting/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
 | 0009 | [702. Largest Element](./DSA/General/largest-element) | [JAVA](./DSA/General/largest-element/solution.java) | ⚪ Unspecified | `General` | `2026-10-18` |
 | 0010 | [237. Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [JAVA](./DSA/Arrays/left-rotate-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-15` |
 | 0011 | [832. Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [JAVA](./DSA/Arrays/left-rotate-array-by-one/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-05` |
@@ -60,6 +60,18 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0009 Palindrome Number](./0009-palindrome-number) | [0009-palindrome-number](./0009-palindrome-number/0009-palindrome-number.java) [JAVA](./0009-palindrome-number/solution.java) | 🟡 Medium | `General` | `2026-11-29` |
+
+### 0013-roman-to-integer (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0013 Roman To Integer](./0013-roman-to-integer) | [0013-roman-to-integer](./0013-roman-to-integer/0013-roman-to-integer.java) | 🟡 Medium | `General` | `2026-12-18` |
+
+### 0028-find-the-index-of-the-first-occurrence-in-a-string (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0028 Find The Index Of The First Occurrence In A String](./0028-find-the-index-of-the-first-occurrence-in-a-string) | [0028-find-the-index-of-the-first-occurrence-in-a-string](./0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | 🟡 Medium | `Strings` | `2026-12-16` |
 
 ### 0029-divide-two-integers (1)
 
@@ -103,6 +115,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0151 Reverse Words In A String](./0151-reverse-words-in-a-string) | [0151-reverse-words-in-a-string](./0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java) | 🟡 Medium | `Strings` | `2026-11-15` |
 
+### 0344-reverse-string (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0344 Reverse String](./0344-reverse-string) | [0344-reverse-string](./0344-reverse-string/0344-reverse-string.java) | 🟡 Medium | `Strings` | `2026-12-16` |
+
 ### 0507-perfect-number (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -138,6 +156,18 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1550 Three Consecutive Odds](./1550-three-consecutive-odds) | [1550-three-consecutive-odds](./1550-three-consecutive-odds/1550-three-consecutive-odds.java) | 🟡 Medium | `General` | `2026-11-12` |
+
+### 1572-matrix-diagonal-sum (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1572 Matrix Diagonal Sum](./1572-matrix-diagonal-sum) | [1572-matrix-diagonal-sum](./1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java) | 🟡 Medium | `Arrays` | `2026-12-16` |
+
+### 1748-sum-of-unique-elements (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1748 Sum Of Unique Elements](./1748-sum-of-unique-elements) | [1748-sum-of-unique-elements](./1748-sum-of-unique-elements/1748-sum-of-unique-elements.java) | 🟡 Medium | `General` | `2026-12-16` |
 
 ### 1832-check-if-the-sentence-is-pangram (1)
 
@@ -179,7 +209,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [2798 Number Of Employees Who Met The Target](./2798-number-of-employees-who-met-the-target) | [JAVA](./2798-number-of-employees-who-met-the-target/Solution.java) | 🟡 Medium | `General` | `2026-11-15` |
+| 0001 | [2798 Number Of Employees Who Met The Target](./2798-number-of-employees-who-met-the-target) | [JAVA](./2798-number-of-employees-who-met-the-target/Solution.java) | 🟡 Medium | `General` | `2026-12-16` |
 
 ### 2894-divisible-and-non-divisible-sums-difference (1)
 
@@ -199,54 +229,14 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [3024 Type Of Triangle](./3024-type-of-triangle) | [3024-type-of-triangle](./3024-type-of-triangle/3024-type-of-triangle.java) | 🟡 Medium | `General` | `2026-11-15` |
 
+### 3232-find-if-digit-game-can-be-won (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [3232 Find If Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won) | [3232-find-if-digit-game-can-be-won](./3232-find-if-digit-game-can-be-won/3232-find-if-digit-game-can-be-won.java) | 🟡 Medium | `General` | `2026-12-22` |
+
 ---
 
 <p align="center">
   Crafted with ❤️ for Problem Solvers by <a href="https://github.com/Arora-Sir">Mohit Arora</a> &nbsp;|&nbsp; Practice on <a href="https://takeuforward.org/pricing?affiliate=arorasir">TakeUForward (TUF+)</a> &nbsp;|&nbsp; ⭐ <a href="https://github.com/Arora-Sir/TUFHub">Star TUFHub on GitHub</a>
 </p>
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0001-two-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0001-two-sum) |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
-| [1480-running-sum-of-1d-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1480-running-sum-of-1d-array) |
-| [1672-richest-customer-wealth](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1672-richest-customer-wealth) |
-| [2798-number-of-employees-who-met-the-target](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
-| [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
-## String
-|  |
-| ------- |
-| [0058-length-of-last-word](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0058-length-of-last-word) |
-| [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
-| [3019-number-of-changing-keys](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3019-number-of-changing-keys) |
-| [3794-reverse-string-prefix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3794-reverse-string-prefix) |
-## Database
-|  |
-| ------- |
-| [1683-invalid-tweets](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1683-invalid-tweets) |
-## Math
-|  |
-| ------- |
-| [1295-find-numbers-with-even-number-of-digits](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
-| [3232-find-if-digit-game-can-be-won](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
-## Two Pointers
-|  |
-| ------- |
-| [0125-valid-palindrome](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0125-valid-palindrome) |
-| [3794-reverse-string-prefix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3794-reverse-string-prefix) |
-## Prefix Sum
-|  |
-| ------- |
-| [1480-running-sum-of-1d-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1480-running-sum-of-1d-array) |
-## Hash Table
-|  |
-| ------- |
-| [0001-two-sum](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0001-two-sum) |
-## Matrix
-|  |
-| ------- |
-| [1672-richest-customer-wealth](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1672-richest-customer-wealth) |
-<!---LeetCode Topics End-->

@@ -1,14 +1,13 @@
 class Solution {
     public int[] insertionSort(int[] nums) {
-        for(int i=1;i<nums.length;i++){
-            int prev=i-1;
-            int curr=i;
-            int currvalue=nums[curr];
-            while(prev>=0 && nums[prev]>currvalue){
-                nums[prev+1]=nums[prev];
-                prev--;
+        for(int i=0;i<nums.length;i++){
+            int key=nums[i];
+            int j=i-1;
+            while(j>=0 &&nums[j]>key){
+                nums[j+1]=nums[j];
+                j--;
             }
-            nums[prev+1]=currvalue;
+            nums[j+1]=key;
         }
         return nums;
     }
