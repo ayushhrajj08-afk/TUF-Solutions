@@ -251,4 +251,16 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0027-remove-element) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
