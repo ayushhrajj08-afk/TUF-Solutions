@@ -254,10 +254,12 @@
 ## Math
 |  |
 | ------- |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
