@@ -247,6 +247,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0027-remove-element) |
+| [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -265,9 +266,14 @@
 ## Simulation
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
 | [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
