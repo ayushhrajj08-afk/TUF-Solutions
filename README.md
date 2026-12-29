@@ -255,6 +255,7 @@
 ## Math
 |  |
 | ------- |
+| [0367-valid-perfect-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0367-valid-perfect-square) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
@@ -276,4 +277,8 @@
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
