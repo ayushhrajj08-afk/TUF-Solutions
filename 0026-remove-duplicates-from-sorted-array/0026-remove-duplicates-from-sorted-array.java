@@ -7,7 +7,7 @@ class Solution {
                 count--;
             }
             else {
-                nums[i + 1 - (nums.length - count)] = nums[i + 1];
+                nums[i+1-nums.length+count]=nums[i+1];
             }
             i++;
         }
