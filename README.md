@@ -246,11 +246,13 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0027-remove-element) |
 | [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0027-remove-element) |
 ## Math
 |  |
