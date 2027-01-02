@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **52** | 1 | 51 | 0 | `2026-12-27` |
+| **53** | 1 | 52 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (26)
+### DSA (27)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -28,26 +28,27 @@
 | 0010 | [237. Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [JAVA](./DSA/Arrays/left-rotate-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-15` |
 | 0011 | [832. Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [JAVA](./DSA/Arrays/left-rotate-array-by-one/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-05` |
 | 0012 | [838. Linear Search](./DSA/General/linear-search) | [JAVA](./DSA/General/linear-search/solution.java) | 🟢 Easy | `Binary-Search` | `2026-10-27` |
-| 0013 | [896. Pattern 1](./DSA/General/pattern-1) | [JAVA](./DSA/General/pattern-1/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
-| 0014 | [953. Pattern 2](./DSA/General/pattern-2) | [JAVA](./DSA/General/pattern-2/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
-| 0015 | [975. Pattern 3](./DSA/General/pattern-3) | [JAVA](./DSA/General/pattern-3/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
-| 0016 | [984. Pattern 4](./DSA/General/pattern-4) | [JAVA](./DSA/General/pattern-4/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
-| 0017 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | ⚪ Unspecified | `General` | `2026-10-26` |
-| 0018 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | ⚪ Unspecified | `General` | `2026-10-26` |
-| 0019 | [101. Reverse a number](./DSA/General/reverse-a-number) | [JAVA](./DSA/General/reverse-a-number/solution.java) | 🟡 Medium | `General` | `2026-11-01` |
-| 0020 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [JAVA](./DSA/Arrays/reverse-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-18` |
-| 0021 | [70. Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [JAVA](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-03` |
-| 0022 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [JAVA](./DSA/Arrays/search-x-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-27` |
-| 0023 | [1031. Selection Sort](./DSA/Arrays/selection-sort) | [JAVA](./DSA/Arrays/selection-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-11-17` |
-| 0024 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-10` |
-| 0025 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [JAVA](./DSA/Arrays/sum-of-array-elements/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-21` |
-| 0026 | [1. Two Sum](./DSA/Arrays/two-sum) | [JAVA](./DSA/Arrays/two-sum/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-27` |
+| 0013 | [729. Lower Bound](./DSA/General/lower-bound-) | [JAVA](./DSA/General/lower-bound-/solution.java) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0014 | [896. Pattern 1](./DSA/General/pattern-1) | [JAVA](./DSA/General/pattern-1/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
+| 0015 | [953. Pattern 2](./DSA/General/pattern-2) | [JAVA](./DSA/General/pattern-2/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
+| 0016 | [975. Pattern 3](./DSA/General/pattern-3) | [JAVA](./DSA/General/pattern-3/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
+| 0017 | [984. Pattern 4](./DSA/General/pattern-4) | [JAVA](./DSA/General/pattern-4/solution.java) | ⚪ Unspecified | `General` | `2026-10-21` |
+| 0018 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | ⚪ Unspecified | `General` | `2026-10-26` |
+| 0019 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | ⚪ Unspecified | `General` | `2026-10-26` |
+| 0020 | [101. Reverse a number](./DSA/General/reverse-a-number) | [JAVA](./DSA/General/reverse-a-number/solution.java) | 🟡 Medium | `General` | `2026-11-01` |
+| 0021 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [JAVA](./DSA/Arrays/reverse-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-18` |
+| 0022 | [70. Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [JAVA](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-03` |
+| 0023 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [JAVA](./DSA/Arrays/search-x-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-27` |
+| 0024 | [1031. Selection Sort](./DSA/Arrays/selection-sort) | [JAVA](./DSA/Arrays/selection-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-11-17` |
+| 0025 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-10` |
+| 0026 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [JAVA](./DSA/Arrays/sum-of-array-elements/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-21` |
+| 0027 | [1. Two Sum](./DSA/Arrays/two-sum) | [JAVA](./DSA/Arrays/two-sum/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-27` |
 
 ### 0001-two-sum (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [0001 Two Sum](./0001-two-sum) | [0001-two-sum](./0001-two-sum/0001-two-sum.java) | 🟡 Medium | `General` | `2026-11-16` |
+| 0001 | [0001 Two Sum](./0001-two-sum) | [0001-two-sum](./0001-two-sum/0001-two-sum.java) | 🟡 Medium | `General` | `2026-12-24` |
 
 ### 0007-reverse-integer (1)
 
@@ -66,6 +67,18 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0013 Roman To Integer](./0013-roman-to-integer) | [0013-roman-to-integer](./0013-roman-to-integer/0013-roman-to-integer.java) | 🟡 Medium | `General` | `2026-12-18` |
+
+### 0026-remove-duplicates-from-sorted-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0026 Remove Duplicates From Sorted Array](./0026-remove-duplicates-from-sorted-array) | [0026-remove-duplicates-from-sorted-array](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | 🟡 Medium | `Arrays` | `2026-12-30` |
+
+### 0027-remove-element (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0027 Remove Element](./0027-remove-element) | [0027-remove-element](./0027-remove-element/0027-remove-element.java) | 🟡 Medium | `General` | `2026-12-27` |
 
 ### 0028-find-the-index-of-the-first-occurrence-in-a-string (1)
 
@@ -109,6 +122,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0075 Sort Colors](./0075-sort-colors) | [0075-sort-colors](./0075-sort-colors/0075-sort-colors.java) | 🟡 Medium | `General` | `2026-11-10` |
 
+### 0125-valid-palindrome (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0125 Valid Palindrome](./0125-valid-palindrome) | [0125-valid-palindrome](./0125-valid-palindrome/0125-valid-palindrome.java) | 🟡 Medium | `General` | `2026-12-23` |
+
 ### 0151-reverse-words-in-a-string (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -121,17 +140,35 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0344 Reverse String](./0344-reverse-string) | [0344-reverse-string](./0344-reverse-string/0344-reverse-string.java) | 🟡 Medium | `Strings` | `2026-12-16` |
 
+### 0367-valid-perfect-square (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0367 Valid Perfect Square](./0367-valid-perfect-square) | [0367-valid-perfect-square](./0367-valid-perfect-square/0367-valid-perfect-square.java) | 🟡 Medium | `General` | `2026-12-29` |
+
 ### 0507-perfect-number (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0507 Perfect Number](./0507-perfect-number) | [0507-perfect-number](./0507-perfect-number/0507-perfect-number.java) | 🟡 Medium | `General` | `2026-12-08` |
 
+### 0704-binary-search (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0704 Binary Search](./0704-binary-search) | [0704-binary-search](./0704-binary-search/0704-binary-search.java) | 🟡 Medium | `Binary-Search` | `2026-12-27` |
+
 ### 0709-to-lower-case (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [0709 To Lower Case](./0709-to-lower-case) | [0709-to-lower-case](./0709-to-lower-case/0709-to-lower-case.java) | 🟡 Medium | `General` | `2026-12-08` |
+
+### 0867-transpose-matrix (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [0867 Transpose Matrix](./0867-transpose-matrix) | [0867-transpose-matrix](./0867-transpose-matrix/0867-transpose-matrix.java) | 🟡 Medium | `Arrays` | `2026-12-28` |
 
 ### 0977-squares-of-a-sorted-array (1)
 
@@ -144,6 +181,24 @@
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1281 Subtract The Product And Sum Of Digits Of An Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer) | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.java) | 🟡 Medium | `General` | `2026-12-07` |
+
+### 1295-find-numbers-with-even-number-of-digits (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1295 Find Numbers With Even Number Of Digits](./1295-find-numbers-with-even-number-of-digits) | [1295-find-numbers-with-even-number-of-digits](./1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java) | 🟡 Medium | `General` | `2026-12-24` |
+
+### 1342-number-of-steps-to-reduce-a-number-to-zero (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1342 Number Of Steps To Reduce A Number To Zero](./1342-number-of-steps-to-reduce-a-number-to-zero) | [1342-number-of-steps-to-reduce-a-number-to-zero](./1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java) | 🟡 Medium | `General` | `2026-12-28` |
+
+### 1480-running-sum-of-1d-array (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1480 Running Sum Of 1d Array](./1480-running-sum-of-1d-array) | [1480-running-sum-of-1d-array](./1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) | 🟡 Medium | `Arrays` | `2026-12-24` |
 
 ### 1486-xor-operation-in-an-array (1)
 
@@ -163,11 +218,23 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1572 Matrix Diagonal Sum](./1572-matrix-diagonal-sum) | [1572-matrix-diagonal-sum](./1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java) | 🟡 Medium | `Arrays` | `2026-12-16` |
 
+### 1672-richest-customer-wealth (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1672 Richest Customer Wealth](./1672-richest-customer-wealth) | [1672-richest-customer-wealth](./1672-richest-customer-wealth/1672-richest-customer-wealth.java) | 🟡 Medium | `General` | `2026-12-24` |
+
 ### 1748-sum-of-unique-elements (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [1748 Sum Of Unique Elements](./1748-sum-of-unique-elements) | [1748-sum-of-unique-elements](./1748-sum-of-unique-elements/1748-sum-of-unique-elements.java) | 🟡 Medium | `General` | `2026-12-16` |
+
+### 1812-determine-color-of-a-chessboard-square (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [1812 Determine Color Of A Chessboard Square](./1812-determine-color-of-a-chessboard-square) | [1812-determine-color-of-a-chessboard-square](./1812-determine-color-of-a-chessboard-square/1812-determine-color-of-a-chessboard-square.java) | 🟡 Medium | `General` | `2026-12-27` |
 
 ### 1832-check-if-the-sentence-is-pangram (1)
 
@@ -223,6 +290,12 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [2942 Find Words Containing Character](./2942-find-words-containing-character) | [2942-find-words-containing-character](./2942-find-words-containing-character/2942-find-words-containing-character.java) | 🟡 Medium | `General` | `2026-12-07` |
 
+### 3019-number-of-changing-keys (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [3019 Number Of Changing Keys](./3019-number-of-changing-keys) | [3019-number-of-changing-keys](./3019-number-of-changing-keys/3019-number-of-changing-keys.java) | 🟡 Medium | `General` | `2026-12-25` |
+
 ### 3024-type-of-triangle (1)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
@@ -235,52 +308,20 @@
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [3232 Find If Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won) | [3232-find-if-digit-game-can-be-won](./3232-find-if-digit-game-can-be-won/3232-find-if-digit-game-can-be-won.java) | 🟡 Medium | `General` | `2026-12-22` |
 
+### 3794-reverse-string-prefix (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [3794 Reverse String Prefix](./3794-reverse-string-prefix) | [3794-reverse-string-prefix](./3794-reverse-string-prefix/3794-reverse-string-prefix.java) | 🟡 Medium | `Strings` | `2026-12-23` |
+
+### 3894-traffic-signal-color (1)
+
+| # | Title | Solution(s) | Difficulty | Topic | Last Synced |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 0001 | [3894 Traffic Signal Color](./3894-traffic-signal-color) | [3894-traffic-signal-color](./3894-traffic-signal-color/3894-traffic-signal-color.java) | 🟡 Medium | `General` | `2026-12-27` |
+
 ---
 
 <p align="center">
   Crafted with ❤️ for Problem Solvers by <a href="https://github.com/Arora-Sir">Mohit Arora</a> &nbsp;|&nbsp; Practice on <a href="https://takeuforward.org/pricing?affiliate=arorasir">TakeUForward (TUF+)</a> &nbsp;|&nbsp; ⭐ <a href="https://github.com/Arora-Sir/TUFHub">Star TUFHub on GitHub</a>
 </p>
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
-| [0027-remove-element](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0027-remove-element) |
-| [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
-## Two Pointers
-|  |
-| ------- |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
-| [0027-remove-element](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0027-remove-element) |
-## Math
-|  |
-| ------- |
-| [0367-valid-perfect-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0367-valid-perfect-square) |
-| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
-| [1812-determine-color-of-a-chessboard-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
-| [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
-## String
-|  |
-| ------- |
-| [1812-determine-color-of-a-chessboard-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1812-determine-color-of-a-chessboard-square) |
-| [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
-## Simulation
-|  |
-| ------- |
-| [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
-| [3894-traffic-signal-color](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/3894-traffic-signal-color) |
-## Bit Manipulation
-|  |
-| ------- |
-| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
-## Matrix
-|  |
-| ------- |
-| [0867-transpose-matrix](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0867-transpose-matrix) |
-## Binary Search
-|  |
-| ------- |
-| [0367-valid-perfect-square](https://github.com/ayushhrajj08-afk/TUF-Solutions/tree/master/0367-valid-perfect-square) |
-<!---LeetCode Topics End-->
